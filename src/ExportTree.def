@@ -1,0 +1,6 @@
+LIBRARY ExportTree
+EXPORTS
+    BKC_OnMenuInit
+    BKC_OnExit
+    BKC_OnPlugInInfo
+    BKC_OnPlugInSetup

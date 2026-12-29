@@ -1,0 +1,44 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include <commctrl.h>
+#include "resource.h"
+
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+
+IDD_PROGRESS DIALOGEX 0, 0, 320, 128
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "メールのエキスポート"
+FONT 9, "Yu Gothic UI", 400, 0, 128
+BEGIN
+    LTEXT   "", IDC_STATUS, 10, 8, 300, 10, SS_NOPREFIX | SS_ENDELLIPSIS
+    LTEXT   "", IDC_FOLDER, 10, 22, 300, 10, SS_NOPREFIX | SS_PATHELLIPSIS
+    CONTROL "", IDC_BAR, PROGRESS_CLASS, 0, 10, 37, 300, 12
+    LTEXT   "", IDC_COUNT, 10, 56, 300, 10, SS_NOPREFIX
+    LTEXT   "", IDC_BYTES, 10, 69, 300, 10, SS_NOPREFIX
+    LTEXT   "", IDC_TIME, 10, 82, 300, 10, SS_NOPREFIX
+    PUSHBUTTON "出力先を開く(&O)", IDC_OPENFOLDER, 172, 106, 70, 15, WS_DISABLED
+    DEFPUSHBUTTON "中断", IDCANCEL, 248, 106, 62, 15
+END
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041104B0"
+        BEGIN
+            VALUE "FileDescription", "Becky! フォルダツリー エキスポート プラグイン"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "OriginalFilename", "ExportTree.dll"
+            VALUE "ProductName", "ExportTree"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0411, 1200
+    END
+END
